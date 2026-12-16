@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — MADBLACKHARE</title>
+  <meta name="description" content="Форма обратной связи и контакты MadBlackHare.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html"><img src="logo.svg" alt="Логотип MadBlackHare">MADBLACKHARE</a>
+    <nav aria-label="Основное меню">
+      <ul class="nav-list" id="navList"><li><a href="index.html">Главная</a></li><li><a href="about.html">О разработчике</a></li><li><a href="games.html">Игры</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="contacts.html" aria-current="page">Контакты</a></li></ul>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Переключить тему">☀</button>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="section">
+  <div class="container layout">
+    <div class="content">
+      <h1>Контакты</h1>
+      <p class="muted" style="margin:10px 0 24px">Для сотрудничества, багрепортов и просто поздороваться.</p>
+      <form id="feedback" novalidate action="#" method="post">
+        <fieldset>
+          <legend>О вас</legend>
+          <div class="row">
+            <div class="field">
+              <label for="name">Имя *</label>
+              <input type="text" id="name" name="name" required placeholder="Иван" pattern="[A-Za-zА-Яа-яЁё\s\-]{2,40}" autocomplete="name">
+              <span class="error" id="err-name"></span>
+            </div>
+            <div class="field">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" required placeholder="name@mail.ru" autocomplete="email">
+              <span class="error" id="err-email"></span>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone" placeholder="+7 900 123-45-67" pattern="\+7[\d\s()\-]{10,16}" autocomplete="tel">
+              <span class="error" id="err-phone"></span>
+            </div>
+            <div class="field">
+              <label for="date">Желаемая дата ответа</label>
+              <input type="date" id="date" name="date">
+              <span class="error" id="err-date"></span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Обращение</legend>
+          <div class="field">
+            <label for="topic">Тема *</label>
+            <select id="topic" name="topic" required>
+              <option value="">— выберите —</option>
+              <option value="collab">Сотрудничество</option>
+              <option value="bug">Сообщить об ошибке</option>
+              <option value="press">Для прессы</option>
+              <option value="other">Другое</option>
+            </select>
+            <span class="error" id="err-topic"></span>
+          </div>
+          <div class="field">
+            <label for="message">Сообщение *</label>
+            <textarea id="message" name="message" required minlength="10" placeholder="Расскажите, что вы хотите обсудить…"></textarea>
+            <span class="error" id="err-message"></span>
+          </div>
+          <div class="field">
+            <span class="label">Как с вами связаться? *</span>
+            <div class="choice">
+              <label><input type="radio" name="contact" value="email"> E-mail</label>
+              <label><input type="radio" name="contact" value="phone"> Телефон</label>
+              <label><input type="radio" name="contact" value="tg"> Мессенджер</label>
+            </div>
+            <span class="error" id="err-contact"></span>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="budget">Бюджет проекта: <output id="budgetOut" for="budget"></output></label>
+              <input type="range" id="budget" name="budget" min="0" max="500000" step="10000" value="50000">
+            </div>
+            <div class="field">
+              <label for="color">Любимый цвет для интерфейса</label>
+              <input type="color" id="color" name="color" value="#52ff8a">
+            </div>
+          </div>
+          <div class="field">
+            <label for="file">Вложение (PNG, JPG, PDF, до 2 МБ)</label>
+            <input type="file" id="file" name="file" accept=".png,.jpg,.jpeg,.pdf">
+            <span class="error" id="err-file"></span>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <div class="choice">
+            <label><input type="checkbox" id="consent" name="consent" required> Согласен на обработку данных *</label>
+            <label><input type="checkbox" id="news" name="news"> Присылать новости студии</label>
+          </div>
+          <span class="error" id="err-consent"></span>
+        </div>
+        <div class="btn-row" style="margin-top:0">
+          <button class="btn" type="submit">Отправить</button>
+          <button class="btn btn--ghost" type="reset">Очистить</button>
+        </div>
+        <p class="form-status" id="formStatus" role="status" hidden></p>
+      </form>
+    </div>
+    <aside>
+      <div class="panel">
+        <h2>Напрямую</h2>
+        <ul>
+          <li>Почта: <a href="mailto:hare@madblackhare.example?subject=Вопрос%20по%20играм">hare@madblackhare.example</a></li>
+          <li>Телефон: <a href="tel:+79001234567">+7 900 123-45-67</a></li>
+          <li>Ответ: в течение 2–3 дней</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <section>
+      <h2>MADBLACKHARE</h2>
+      <p class="muted">Инди-студия из одного человека. Страшные, странные и немного смешные игры. Учебный проект: все названия и тексты выдуманы.</p>
+    </section>
+    <nav aria-label="Карта сайта">
+      <h3>Разделы</h3>
+      <ul><li><a href="index.html">Главная</a></li><li><a href="about.html">О разработчике</a></li><li><a href="games.html">Игры</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+    </nav>
+    <section>
+      <h3>Связь</h3>
+      <ul>
+        <li><a href="mailto:hare@madblackhare.example">hare@madblackhare.example</a></li>
+        <li><a href="tel:+79001234567">+7 900 123-45-67</a></li>
+      </ul>
+      <p class="muted">© 2026 MadBlackHare</p>
+    </section>
+  </div>
+</footer>
+<button class="icon-btn to-top" id="toTop" type="button" aria-label="Наверх">↑</button>
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal__dialog">
+    <button class="icon-btn modal__close" type="button" aria-label="Закрыть">✕</button>
+    <div class="modal__body"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

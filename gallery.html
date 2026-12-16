@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Галерея — MADBLACKHARE</title>
+  <meta name="description" content="Скриншоты, арты и трейлер игр MadBlackHare.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html"><img src="logo.svg" alt="Логотип MadBlackHare">MADBLACKHARE</a>
+    <nav aria-label="Основное меню">
+      <ul class="nav-list" id="navList"><li><a href="index.html">Главная</a></li><li><a href="about.html">О разработчике</a></li><li><a href="games.html">Игры</a></li><li><a href="gallery.html" aria-current="page">Галерея</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Переключить тему">☀</button>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="section">
+  <div class="container">
+    <h1>Галерея</h1>
+    <div class="toolbar" style="margin-top:18px">
+      <button class="chip is-active" type="button" data-cat="all">Все</button>
+      <button class="chip" type="button" data-cat="art">Арт</button>
+      <button class="chip" type="button" data-cat="levels">Уровни</button>
+      <button class="chip" type="button" data-cat="ui">Интерфейс</button>
+    </div>
+    <div class="gallery" id="gallery">
+<figure data-cat="art"><img src="images/s1.jpg" alt="Скриншот: Лес" loading="lazy"><figcaption>Лес</figcaption></figure>
+<figure data-cat="levels"><img src="images/s2.jpg" alt="Скриншот: Коридор" loading="lazy"><figcaption>Коридор</figcaption></figure>
+<figure data-cat="art"><img src="images/s3.jpg" alt="Скриншот: Город" loading="lazy"><figcaption>Город</figcaption></figure>
+<figure data-cat="levels"><img src="images/s4.jpg" alt="Скриншот: Комната" loading="lazy"><figcaption>Комната</figcaption></figure>
+<figure data-cat="art"><img src="images/s5.jpg" alt="Скриншот: Чаща" loading="lazy"><figcaption>Чаща</figcaption></figure>
+<figure data-cat="ui"><img src="images/s6.jpg" alt="Скриншот: Терминал" loading="lazy"><figcaption>Терминал</figcaption></figure>
+<figure data-cat="art"><img src="images/s7.jpg" alt="Скриншот: Глаза" loading="lazy"><figcaption>Глаза</figcaption></figure>
+<figure data-cat="ui"><img src="images/s8.jpg" alt="Скриншот: Морковка" loading="lazy"><figcaption>Морковка</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="container media-grid">
+    <figure>
+      <video controls preload="metadata" poster="images/poster.jpg"><source src="media/trailer.mp4" type="video/mp4">Видео не поддерживается.</video>
+      <figcaption>Трейлер (заглушка, 6 сек.)</figcaption>
+    </figure>
+    <div class="panel">
+      <h2>Про кадры</h2>
+      <p>Все изображения сгенерированы для учебного проекта. Нажмите на картинку, чтобы открыть крупно.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <section>
+      <h2>MADBLACKHARE</h2>
+      <p class="muted">Инди-студия из одного человека. Страшные, странные и немного смешные игры. Учебный проект: все названия и тексты выдуманы.</p>
+    </section>
+    <nav aria-label="Карта сайта">
+      <h3>Разделы</h3>
+      <ul><li><a href="index.html">Главная</a></li><li><a href="about.html">О разработчике</a></li><li><a href="games.html">Игры</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+    </nav>
+    <section>
+      <h3>Связь</h3>
+      <ul>
+        <li><a href="mailto:hare@madblackhare.example">hare@madblackhare.example</a></li>
+        <li><a href="tel:+79001234567">+7 900 123-45-67</a></li>
+      </ul>
+      <p class="muted">© 2026 MadBlackHare</p>
+    </section>
+  </div>
+</footer>
+<button class="icon-btn to-top" id="toTop" type="button" aria-label="Наверх">↑</button>
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal__dialog">
+    <button class="icon-btn modal__close" type="button" aria-label="Закрыть">✕</button>
+    <div class="modal__body"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

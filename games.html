@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Игры — MADBLACKHARE</title>
+  <meta name="description" content="Каталог игр MadBlackHare с поиском и фильтром.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html"><img src="logo.svg" alt="Логотип MadBlackHare">MADBLACKHARE</a>
+    <nav aria-label="Основное меню">
+      <ul class="nav-list" id="navList"><li><a href="index.html">Главная</a></li><li><a href="about.html">О разработчике</a></li><li><a href="games.html" aria-current="page">Игры</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Переключить тему">☀</button>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="section">
+  <div class="container">
+    <h1>Игры</h1>
+    <p class="muted" style="margin:10px 0 24px">Каталог загружается из games.json. Название и жанр можно искать и фильтровать.</p>
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Поиск по названию…" aria-label="Поиск">
+      <select id="genre" aria-label="Жанр">
+        <option value="all">Все жанры</option>
+        <option value="horror">Horror</option>
+        <option value="puzzle">Puzzle</option>
+        <option value="platformer">Platformer</option>
+        <option value="arcade">Arcade</option>
+      </select>
+      <span id="count" class="muted" aria-live="polite"></span>
+    </div>
+    <div class="cards" id="cards"></div>
+    <p class="muted" id="loadNote" style="margin-top:16px;font-size:14px"></p>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="container">
+    <h2 class="section-title">Планы</h2>
+    <ul>
+      <li>Night Shift: Burrow — плейтест в начале 2027 года;</li>
+      <li>Carrot Protocol — порт на мобильные платформы;</li>
+      <li>новый джем-проект — по результатам голосования подписчиков.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <section>
+      <h2>MADBLACKHARE</h2>
+      <p class="muted">Инди-студия из одного человека. Страшные, странные и немного смешные игры. Учебный проект: все названия и тексты выдуманы.</p>
+    </section>
+    <nav aria-label="Карта сайта">
+      <h3>Разделы</h3>
+      <ul><li><a href="index.html">Главная</a></li><li><a href="about.html">О разработчике</a></li><li><a href="games.html">Игры</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+    </nav>
+    <section>
+      <h3>Связь</h3>
+      <ul>
+        <li><a href="mailto:hare@madblackhare.example">hare@madblackhare.example</a></li>
+        <li><a href="tel:+79001234567">+7 900 123-45-67</a></li>
+      </ul>
+      <p class="muted">© 2026 MadBlackHare</p>
+    </section>
+  </div>
+</footer>
+<button class="icon-btn to-top" id="toTop" type="button" aria-label="Наверх">↑</button>
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal__dialog">
+    <button class="icon-btn modal__close" type="button" aria-label="Закрыть">✕</button>
+    <div class="modal__body"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

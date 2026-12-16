@@ -1,0 +1,6 @@
+[
+  {"id":1,"title":"Night Shift: Burrow","genre":"horror","year":2026,"status":"В разработке","img":"images/g1.jpg","desc":"Ночная смена в заброшенном супермаркете. Камеры показывают то, чего там нет. Короткий хоррор в духе VHS.","platform":"PC"},
+  {"id":2,"title":"Carrot Protocol","genre":"puzzle","year":2025,"status":"Вышла","img":"images/g2.jpg","desc":"Головоломка про терминал, пароли и одну очень важную морковку. Пиксель-арт и ЭЛТ-шум.","platform":"PC, Web"},
+  {"id":3,"title":"Static Bunny","genre":"platformer","year":2025,"status":"Вышла","img":"images/g3.jpg","desc":"Платформер в лесу помех. Прыгай, пока картинка не рассыпалась.","platform":"PC"},
+  {"id":4,"title":"Fastfood Run","genre":"arcade","year":2024,"status":"Вышла","img":"images/g4.jpg","desc":"Аркада на выживание: развези заказы до рассвета и не смотри в окна.","platform":"PC, Mobile"}
+]

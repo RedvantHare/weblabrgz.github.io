@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Главная — MADBLACKHARE</title>
+  <meta name="description" content="Сайт инди-разработчика игр MadBlackHare: хорроры, головоломки, аркады.">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- ВНУТРЕННИЕ стили (internal): только для главной страницы -->
+  <style>
+    .news-date { color: var(--danger); font-size: 14px; }
+    #featured-title { text-shadow: 0 0 14px var(--shadow); }
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html"><img src="logo.svg" alt="Логотип MadBlackHare">MADBLACKHARE</a>
+    <nav aria-label="Основное меню">
+      <ul class="nav-list" id="navList"><li><a href="index.html" aria-current="page">Главная</a></li><li><a href="about.html">О разработчике</a></li><li><a href="games.html">Игры</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Переключить тему">☀</button>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="hero__kicker">indie game developer</p>
+      <h1 class="glitch">MadBlack<br>Hare</h1>
+      <p style="margin-top:16px; max-width:46ch">Делаю короткие игры, которые выглядят так, будто их нашли на старой видеокассете. Один разработчик, один кролик, много шума.</p>
+      <div class="btn-row">
+        <a class="btn" href="games.html">Смотреть игры</a>
+        <button class="btn btn--ghost" type="button" data-modal-video>▶ Трейлер</button>
+      </div>
+    </div>
+    <figure>
+      <img src="images/hero.jpg" alt="Силуэт кролика с красными глазами на фоне луны">
+      <figcaption>Кадр из будущего проекта (концепт)</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="container layout">
+  <div class="content">
+    <section class="section reveal" aria-labelledby="featured-title">
+      <h2 class="section-title" id="featured-title">Избранные игры</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="images/g1.jpg" alt="Коридор супермаркета из игры Night Shift: Burrow" loading="lazy">
+          <div class="card__body">
+            <h3>Night Shift: Burrow</h3>
+            <p class="meta"><span class="tag">horror</span>2026</p>
+            <p>Ночная смена, камеры наблюдения и то, что на них не должно появляться.</p>
+            <a class="btn btn--ghost" href="games.html">Подробнее</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/g2.jpg" alt="Пиксельная морковка из игры Carrot Protocol" loading="lazy">
+          <div class="card__body">
+            <h3>Carrot Protocol</h3>
+            <p class="meta"><span class="tag">puzzle</span>2025</p>
+            <p>Головоломка про терминал, пароли и одну очень важную морковку.</p>
+            <a class="btn btn--ghost" href="games.html">Подробнее</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/g3.jpg" alt="Лес помех из игры Static Bunny" loading="lazy">
+          <div class="card__body">
+            <h3>Static Bunny</h3>
+            <p class="meta"><span class="tag">platformer</span>2025</p>
+            <p>Платформер в лесу помех. Прыгай, пока картинка не рассыпалась.</p>
+            <a class="btn btn--ghost" href="games.html">Подробнее</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="slider-title">
+      <h2 class="section-title" id="slider-title">Кадры из игр</h2>
+      <div class="slider" id="slider">
+        <div class="slider__track">
+          <figure class="slider__slide"><img src="images/s1.jpg" alt="Луна над лесом"><figcaption>Лес помех</figcaption></figure>
+          <figure class="slider__slide"><img src="images/s2.jpg" alt="Тёмный коридор с красной лампой"><figcaption>Коридор смены</figcaption></figure>
+          <figure class="slider__slide"><img src="images/s3.jpg" alt="Ночной город в стиле ЭЛТ"><figcaption>Город после закрытия</figcaption></figure>
+          <figure class="slider__slide"><img src="images/s4.jpg" alt="Комната с монитором"><figcaption>Рабочее место</figcaption></figure>
+        </div>
+        <button class="icon-btn slider__btn slider__btn--prev" type="button" aria-label="Предыдущий слайд">‹</button>
+        <button class="icon-btn slider__btn slider__btn--next" type="button" aria-label="Следующий слайд">›</button>
+        <div class="slider__dots"></div>
+      </div>
+    </section>
+  </div>
+
+  <aside aria-label="Новости">
+    <div class="panel reveal">
+      <h3>Новости</h3>
+      <ul>
+        <li><span class="news-date">12.12.2026</span><br>Закрыт приём заявок на плейтест Night Shift.</li>
+        <li><span class="news-date">01.11.2026</span><br>Carrot Protocol получила обновление 1.2.</li>
+        <li><span class="news-date">15.09.2026</span><br>Новый трейлер уже на сайте.</li>
+      </ul>
+    </div>
+    <div class="panel reveal">
+      <h4>Статус студии</h4>
+      <h5>Сейчас в работе</h5>
+      <h6>Night Shift: Burrow — 60%</h6>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <section>
+      <h2>MADBLACKHARE</h2>
+      <p class="muted">Инди-студия из одного человека. Страшные, странные и немного смешные игры. Учебный проект: все названия и тексты выдуманы.</p>
+    </section>
+    <nav aria-label="Карта сайта">
+      <h3>Разделы</h3>
+      <ul><li><a href="index.html">Главная</a></li><li><a href="about.html">О разработчике</a></li><li><a href="games.html">Игры</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+    </nav>
+    <section>
+      <h3>Связь</h3>
+      <ul>
+        <li><a href="mailto:hare@madblackhare.example">hare@madblackhare.example</a></li>
+        <li><a href="tel:+79001234567">+7 900 123-45-67</a></li>
+      </ul>
+      <p class="muted">© 2026 MadBlackHare</p>
+    </section>
+  </div>
+</footer>
+<button class="icon-btn to-top" id="toTop" type="button" aria-label="Наверх">↑</button>
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal__dialog">
+    <button class="icon-btn modal__close" type="button" aria-label="Закрыть">✕</button>
+    <div class="modal__body"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
